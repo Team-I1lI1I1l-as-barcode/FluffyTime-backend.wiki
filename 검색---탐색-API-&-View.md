@@ -44,6 +44,25 @@
     - `200 OK`: 성공적으로 탐색 화면 로드
     - `400 Bad Request` : 검색어가 유효하지 않은 경우 (예: 비어있는 검색어)
 - **Response:**
+
+```json
+{
+  "code": "200",
+  "message": "Successfully loaded name search results.",
+  "data": {
+    "query": "검색어",
+    "results": [ /* 검색된 이름 기반 데이터 */ ]
+  }
+}
+```
+
+```json
+{
+  "code": "400",
+  "message": "Invalid query"
+}
+```
+
 </aside>
 <aside>
 5️⃣   계정 검색
@@ -58,21 +77,23 @@
     - `200 OK`: 성공적으로 탐색 화면 로드
     - `400 Bad Request` : 검색어가 유효하지 않은 경우 (예: 비어있는 검색어)
 - **Response:**
+
+```json
+{
+  "code": "200",
+  "message": "Successfully loaded account search results.",
+  "data": {
+    "query": "검색어",
+    "results": [ /* 검색된 계정 기반 데이터 */ ]
+  }
+}
+```
+
+```json
+{
+  "code": "400",
+  "message": "Invalid query"
+}
+```
 </aside>
 
-
-***
-## 검색 / 탐색 View 목록
-### 📌 **아이디, 비밀번호 검증 View**
-- **Method**: POST
-- **URL**: `/api/users/login`
-- **Description**: 로그인 / 아이디(이메일), 비밀번호 검증
-- **View Template**: x
-- **Request Parameters**:
-    - `email` : ID(이메일)
-    - `password` : 비밀번호
-- **Response Status Code**:
-    - `200 ok` : access token cookie, refresh token cookie
-    - `400 bad request` : 응답 코드, 메세지
-    - `404 not found`: 응답 코드, 메세지
-    - `401 unauthorized`: 응답 코드, 메세지
