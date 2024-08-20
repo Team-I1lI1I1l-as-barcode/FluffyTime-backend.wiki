@@ -299,7 +299,7 @@
 ***
 ## 마이페이지 / 유저페이지 View 목록
 
-### 📌 ** 마이페이지 화면 View**
+### 📌 **마이페이지 화면 View**
 - **Method**: GET
 - **URL**: `/mypage/{id}`
 - **Description**: 마이페이지 페이지 로드
@@ -310,7 +310,7 @@
 - **Response Status Code**:
     - `200 ok` : 마이페이지 페이지 로드 성공
  
-### 📌 ** 프로필 편집 화면 View**
+### 📌 **프로필 편집 화면 View**
 - **Method**: GET
 - **URL**: `/mypage/profile/edit/{id}`
 - **Description**: 사용자의 프로필 편집(화면) 페이지 로드
@@ -320,7 +320,7 @@
     - `HttpServletRequest` : 클라이언트의 HTTP 요청
 - **Response Status Code**:
     - `200 ok` : 프로필 편집 페이지 로드 성공
-### 📌 ** 유저페이지 화면 View**
+### 📌 **유저페이지 화면 View**
 - **Method**: GET
 - **URL**: ` /userpages/{id}`
 - **Description**: 유저페이지 로드
