@@ -49,3 +49,28 @@
     "message": "댓글 등록 실패!"
 }
 ```
+***
+### 📌 **댓글 삭제**
+
+- **Method**: DELETE
+- **URL**: `/api/comments/delete/{commentId}`
+- **Description**: 댓글 삭제
+- **View Template**: X
+- **Request Parameters**:
+    - `commentId` : 댓글 ID
+- **Response Status Code**:
+    - `200 OK`: 댓글 삭제 성공
+    - `400 Bad Request`: 댓글 아이디 값 잘못됨
+- **Response**:
+```json
+{
+    "code": 201,
+    "message": "댓글 등록 성공!"
+}
+```
+```json
+{
+    "code": 400,
+    "message": "댓글 등록 실패!"
+}
+```
