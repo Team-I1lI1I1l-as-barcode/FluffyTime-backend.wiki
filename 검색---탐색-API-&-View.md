@@ -30,8 +30,36 @@
   "message": "Page not found"
 }
 ```
-
 </aside>
+<aside>
+4️⃣   이름 검색
+
+- **Method**: GET
+- **URL**: `/api/search/names`
+- **Description**: 이름 검색 화면
+- **View Template**: `search.html`
+- **Request Parameters**:
+    - 작성자가 입력한 검색어 텍스트 값
+- **Response Status Code**:
+    - `200 OK`: 성공적으로 탐색 화면 로드
+    - `400 Bad Request` : 검색어가 유효하지 않은 경우 (예: 비어있는 검색어)
+- **Response:**
+</aside>
+<aside>
+5️⃣   계정 검색
+
+- **Method**: GET
+- **URL**: `/api/search/accounts`
+- **Description**: 계정 검색 화면
+- **View Template**: `search.html`
+- **Request Parameters**:
+    - 작성자가 입력한 검색어 텍스트 값
+- **Response Status Code**:
+    - `200 OK`: 성공적으로 탐색 화면 로드
+    - `400 Bad Request` : 검색어가 유효하지 않은 경우 (예: 비어있는 검색어)
+- **Response:**
+</aside>
+
 
 ***
 ## 검색 / 탐색 View 목록
