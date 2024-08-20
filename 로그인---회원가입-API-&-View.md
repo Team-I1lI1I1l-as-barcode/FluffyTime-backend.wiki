@@ -3,10 +3,11 @@
 ## 로그인 / 회원가입 API 목록
 ### 📌 **아이디, 비밀번호 검증 API**
 - **Method**: POST
-- **URL**: `/api/users/login`
+- **URL**: `/api/users/login?redirectURL={redirectURL}`
 - **Description**: 로그인 / 아이디(이메일), 비밀번호 검증
 - **View Template**: x
 - **Request Parameters**:
+    - `redirectURL` : 리디렉션 경로
     - `email` : ID(이메일)
     - `password` : 비밀번호
 - **Response Status Code**:
