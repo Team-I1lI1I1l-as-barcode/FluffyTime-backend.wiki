@@ -64,13 +64,61 @@
 - **Response**:
 ```json
 {
-    "code": 201,
-    "message": "댓글 등록 성공!"
+    "code": 200
 }
 ```
 ```json
 {
-    "code": 400,
-    "message": "댓글 등록 실패!"
+    "code": 400
+}
+```
+***
+### 📌 **댓글 수정**
+
+- **Method**: PUT
+- **URL**: `/api/comments/edit/{commentId}`
+- **Description**: 댓글 수정
+- **View Template**: X
+- **Request Parameters**:
+    - `commentId` : 댓글 ID
+- **Response Status Code**:
+    - `200 OK`: 댓글 수정 성공
+    - `400 Bad Request`: 댓글 아이디 값 잘못됨
+- **Response**:
+```json
+{
+    "code": 200
+}
+```
+```json
+{
+    "code": 400
+}
+```
+***
+### 📌 **댓글 조회**
+
+- **Method**: GET
+- **URL**: `/api/comments/post/{postId}`
+- **Description**: 댓글 목록 조회
+- **View Template**: X
+- **Request Parameters**:
+    - `postId` : 게시글 ID
+- **Response Status Code**:
+    - `200 OK`: 댓글 목록 (Array)
+- **Response**:
+```json
+{
+  "code": 200,
+  "message": "댓글 조회 성공!"
+  "data": {
+		"comment": {
+		"commentId": 1,
+		"postId": 1,
+		"content": "content",
+		"createdAt": "2024-07-30",
+		...
+		}
+	}
 }
 ```
