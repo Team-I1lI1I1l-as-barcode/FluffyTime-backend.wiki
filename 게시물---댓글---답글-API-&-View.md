@@ -37,3 +37,15 @@
     - `201 Created`: 댓글 등록 성공
     - `400 Bad Request`: 입력 값 오류
 - **Response:**
+```json
+{
+    "code": 201,
+    "message": "댓글 등록 성공!"
+}
+```
+```json
+{
+    "code": 400,
+    "message": "댓글 등록 실패!"
+}
+```
