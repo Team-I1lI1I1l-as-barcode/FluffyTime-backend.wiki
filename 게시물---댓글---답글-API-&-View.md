@@ -22,17 +22,20 @@
 }
 ```
 ***
-## 게시물 / 댓글 / 답글 View 목록
-### 📌 **아이디, 비밀번호 검증 View**
-- **Method**: POST
-- **URL**: `/api/users/login`
-- **Description**: 로그인 / 아이디(이메일), 비밀번호 검증
-- **View Template**: x
+<aside>
+2️⃣ **댓글 등록**
+
+- **Method**: GET
+- **URL**: `/api/comments/reg`
+- **Description**: 댓글 등록
+- **View Template:** X
 - **Request Parameters**:
-    - `email` : ID(이메일)
-    - `password` : 비밀번호
+    - `postId` : 게시글 ID
+    - `userId` : 유저 ID
+    - `content` : 댓글 내용
+    - `createdAt` : 댓글 생성일자
 - **Response Status Code**:
-    - `200 ok` : access token cookie, refresh token cookie
-    - `400 bad request` : 응답 코드, 메세지
-    - `404 not found`: 응답 코드, 메세지
-    - `401 unauthorized`: 응답 코드, 메세지
+    - `201 Created`: 댓글 등록 성공
+    - `400 Bad Request`: 입력 값 오류
+- **Response:**
+</aside>
