@@ -177,7 +177,7 @@
 ```
 ``` json
 {
-  "code": "ME-002,
+  "code": "ME-002",
   "message": "이미지를 업로드해야합니다."
 }
 ```
@@ -214,7 +214,7 @@
 ```
 ``` json
 {
-  "code": "ME-002,
+  "code": "ME-002",
   "message": "이미지를 업로드해야합니다."
 }
 ```
@@ -260,7 +260,7 @@
   "message": "서버 에러"
 }
 ```
-### 📌 **유저 정보 로드API**
+### 📌 **유저페이지 정보 로드API**
 - **Method**: GET
 - **URL**: `/api/users/pages`
 - **Description**: 유저페이지에 보여지는 유저 정보 로드
@@ -320,3 +320,12 @@
     - `HttpServletRequest` : 클라이언트의 HTTP 요청
 - **Response Status Code**:
     - `200 ok` : 프로필 편집 페이지 로드 성공
+### 📌 ** 유저페이지 화면 View**
+- **Method**: GET
+- **URL**: ` /userpages/{id}`
+- **Description**: 유저페이지 로드
+- **View Template**: /users/userpages.html
+- **Request Parameters**:
+    - `nickname` : 유저명
+- **Response Status Code**:
+    - `200 ok` : 유저페이지 로드 성공 
