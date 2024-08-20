@@ -16,20 +16,12 @@
 
 ```json
 {
-  "code": "200",
-  "message": "Successfully loaded explore screen",
   "data": {
-    "posts": [ /* 최신 포스트 리스트 */ ],
+    "list": [ /* 최신 포스트 리스트 */ ],
   }
 }
 ```
 
-```json
-{
-  "code": "404",
-  "message": "Page not found"
-}
-```
 </aside>
 <aside>
 4️⃣   이름 검색
@@ -47,19 +39,9 @@
 
 ```json
 {
-  "code": "200",
-  "message": "Successfully loaded name search results.",
   "data": {
-    "query": "검색어",
-    "results": [ /* 검색된 이름 기반 데이터 */ ]
+    "list": [ /* 검색된 이름 기반 데이터 */ ]
   }
-}
-```
-
-```json
-{
-  "code": "400",
-  "message": "Invalid query"
 }
 ```
 
@@ -80,20 +62,11 @@
 
 ```json
 {
-  "code": "200",
-  "message": "Successfully loaded account search results.",
   "data": {
-    "query": "검색어",
-    "results": [ /* 검색된 계정 기반 데이터 */ ]
+    "list": [ /* 검색된 계정 기반 데이터 */ ]
   }
 }
 ```
 
-```json
-{
-  "code": "400",
-  "message": "Invalid query"
-}
-```
 </aside>
 
