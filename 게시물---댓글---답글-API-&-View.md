@@ -23,7 +23,7 @@
 ```
 ***
 <aside>
-2️⃣ **댓글 등록**
+### 📌 **댓글 등록**
 
 - **Method**: GET
 - **URL**: `/api/comments/reg`
