@@ -1,38 +1,27 @@
 # 인증 / 인가 API & View
 
 ## 인증 / 인가 API 목록
-### 📌 **아이디, 비밀번호 검증 API**
+### 📌 AccessToken 재발급
 - **Method**: POST
-- **URL**: `/api/users/login`
-- **Description**: 로그인 / 아이디(이메일), 비밀번호 검증
+- **URL**: `*/api/auth/refreshToken*`
+- **Description**: RefreshToken 이용하여 AccessToken 재발급
 - **View Template**: x
-- **Request Parameters**:
-    - `email` : ID(이메일)
-    - `password` : 비밀번호
+- **Request Parameters**: x
 - **Response Status Code**:
-    - `200 ok` : access token cookie, refresh token cookie
-    - `400 bad request` : 응답 코드, 메세지
-    - `404 not found`: 응답 코드, 메세지
+    - `200 ok` : access token cookie
     - `401 unauthorized`: 응답 코드, 메세지
-- **Response**
+- **Response:**
 ```json
 {
-    "code": "GE-010",
-    "message": "잘못된 요청"
+    "code": "JWTE-002",
+    "message": "토큰을 찾을 수 없습니다."
+}
+```
+```json
+{
+    "code": "JWTE-003",
+    "message": "유효하지 않은 토큰"
 }
 ```
 ***
 ## 인증 / 인가 View 목록
-### 📌 **아이디, 비밀번호 검증 View**
-- **Method**: POST
-- **URL**: `/api/users/login`
-- **Description**: 로그인 / 아이디(이메일), 비밀번호 검증
-- **View Template**: x
-- **Request Parameters**:
-    - `email` : ID(이메일)
-    - `password` : 비밀번호
-- **Response Status Code**:
-    - `200 ok` : access token cookie, refresh token cookie
-    - `400 bad request` : 응답 코드, 메세지
-    - `404 not found`: 응답 코드, 메세지
-    - `401 unauthorized`: 응답 코드, 메세지
