@@ -229,7 +229,7 @@
 
 ```json
 {
-	 "postId": "Post Id",
+   "postId": "Post Id",
    "content": "게시글 등록하는 내용",
    "created_at": "생성일",
    "updated_at": null
@@ -325,7 +325,7 @@
 
 ```json
 {
-	 "postId": "Post Id",
+   "postId": "Post Id",
    "content": "게시글 등록하는 내용",
    "created_at": "생성일",
    "updated_at": "수정일"
