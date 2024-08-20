@@ -22,7 +22,6 @@
 }
 ```
 ***
-<aside>
 ### 📌 **댓글 등록**
 
 - **Method**: GET
@@ -38,4 +37,3 @@
     - `201 Created`: 댓글 등록 성공
     - `400 Bad Request`: 입력 값 오류
 - **Response:**
-</aside>
