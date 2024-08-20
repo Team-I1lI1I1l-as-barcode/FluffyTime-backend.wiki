@@ -36,19 +36,6 @@
 - **Response Status Code**:
     - `201 Created`: 댓글 등록 성공
     - `400 Bad Request`: 입력 값 오류
-- **Response:**
-```json
-{
-    "code": 201,
-    "message": "댓글 등록 성공!"
-}
-```
-```json
-{
-    "code": 400,
-    "message": "댓글 등록 실패!"
-}
-```
 ***
 ### 📌 **댓글 삭제**
 
@@ -61,17 +48,6 @@
 - **Response Status Code**:
     - `200 OK`: 댓글 삭제 성공
     - `400 Bad Request`: 댓글 아이디 값 잘못됨
-- **Response**:
-```json
-{
-    "code": 200
-}
-```
-```json
-{
-    "code": 400
-}
-```
 ***
 ### 📌 **댓글 수정**
 
@@ -84,17 +60,6 @@
 - **Response Status Code**:
     - `200 OK`: 댓글 수정 성공
     - `400 Bad Request`: 댓글 아이디 값 잘못됨
-- **Response**:
-```json
-{
-    "code": 200
-}
-```
-```json
-{
-    "code": 400
-}
-```
 ***
 ### 📌 **댓글 조회**
 
@@ -109,7 +74,6 @@
 - **Response**:
 ```json
 {
-  "code": 200,
   "message": "댓글 조회 성공!"
   "data": {
 		"comment": {
@@ -136,12 +100,6 @@
     - `createdAt` : 답글 생성일자
 - **Response Status Code**:
     - `201 Created`: 답글 작성 성공
-- **Response:**
-```json
-{
-    "code": 201
-}
-```
 ***
 ### 📌 **답글 삭제**
 
@@ -154,17 +112,6 @@
 - **Response Status Code**:
     - `200 OK`: 답글 삭제 성공
     - `400 Bad Request`: 답글 아이디 요청 잘못됨
-- **Response:**
-```json
-{
-    "code": 200
-}
-```
-```json
-{
-    "code": 400
-}
-```
 ***
 ### 📌 **답글 수정**
 
@@ -177,17 +124,6 @@
 - **Response Status Code**:
     - `200 OK`: 답글 수정 성공
     - `400 Bad Request`: 답글 아이디 요청 잘못됨
-- **Response**:
-```json
-{
-    "code": 200
-}
-```
-```json
-{
-    "code": 400
-}
-```
 ***
 ### 📌 **답글 조회**
 
@@ -203,7 +139,6 @@
 ```json
 {
     {
-  "code": 200,
   "message": "답글 조회 성공!"
   "data": {
 		"reply": {
