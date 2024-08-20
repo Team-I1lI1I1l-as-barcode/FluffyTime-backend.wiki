@@ -11,4 +11,4 @@
   * [게시물/댓글/답글](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EA%B2%8C%EC%8B%9C%EB%AC%BC---%EB%8C%93%EA%B8%80---%EB%8B%B5%EA%B8%80-API-&-View)
   * [검색/탐색](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EA%B2%80%EC%83%89---%ED%83%90%EC%83%89-API-&-View)
   * [팔로우](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%ED%8C%94%EB%A1%9C%EC%9A%B0-API-&-View)
-  * [좋아](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-API-&-View)
+  * [좋아요](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-API-&-View)
