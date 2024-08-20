@@ -1,38 +1,52 @@
 # 좋아요 API & View
 
 ## 좋아요 API 목록
-### 📌 **아이디, 비밀번호 검증 API**
+### 📌 **게시물 좋아요/취소 기능**
 - **Method**: POST
-- **URL**: `/api/users/login`
-- **Description**: 로그인 / 아이디(이메일), 비밀번호 검증
-- **View Template**: x
+- **URL**: `/api/likes/post/{postId}`
+- **Description**: 게시글 좋아요/취소
 - **Request Parameters**:
-    - `email` : ID(이메일)
-    - `password` : 비밀번호
+    - `postId` : 게시글 ID
+    - `userId` : 유저 ID
 - **Response Status Code**:
-    - `200 ok` : access token cookie, refresh token cookie
-    - `400 bad request` : 응답 코드, 메세지
-    - `404 not found`: 응답 코드, 메세지
-    - `401 unauthorized`: 응답 코드, 메세지
-- **Response**
+    - `200 OK`: 좋아요 업데이트 성공
+    - `404 Not Found` : 좋아요를 할 게시글 찾을 수 없음
+    - `400 Bad Request` : 데이터 요청 잘못됨
+- **Response:**
 ```json
 {
-    "code": "GE-010",
-    "message": "잘못된 요청"
+    "code": 200
+}
+```
+```json
+{
+  "code": "GE-002",
+  "message": "게시글을 찾을 수 없습니다"
+}
+```
+```json
+{
+  "code": 400
 }
 ```
 ***
-## 좋아요 View 목록
-### 📌 **아이디, 비밀번호 검증 View**
-- **Method**: POST
-- **URL**: `/api/users/login`
-- **Description**: 로그인 / 아이디(이메일), 비밀번호 검증
-- **View Template**: x
+### 📌 **게시물 좋아요 목록 조회 **
+- **Method**: GET
+- **URL**: `/api/likes/post/{postId}/list`
+- **Description**: 게시글 좋아요를 한 유저 목록 조회
 - **Request Parameters**:
-    - `email` : ID(이메일)
-    - `password` : 비밀번호
+    - `postId` : 게시글 ID
 - **Response Status Code**:
-    - `200 ok` : access token cookie, refresh token cookie
-    - `400 bad request` : 응답 코드, 메세지
-    - `404 not found`: 응답 코드, 메세지
-    - `401 unauthorized`: 응답 코드, 메세지
+    - `200 OK`: 좋아요 한 유저 목록
+- **Response:**
+```json
+{
+  "data": {
+    "likesuser": {
+     "userId": 456,
+     "nickname": "user1",
+     ...
+     }
+   }
+}
+```
