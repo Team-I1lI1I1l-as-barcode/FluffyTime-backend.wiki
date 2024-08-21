@@ -6,9 +6,10 @@ git 브랜치 전략
 ---
 git commit 컨벤션
 
+gitmoji -c : [커밋에 맞는 gitmoji를 선택합니다]
+Enter the commit title : []
 
 
-gitmoji
 | 아이콘 | 코드 | 설명 | 원문 |
 |--------|------|--------------|------------|
 | 🎨     | `:art:` | 코드의 구조/형태 개선 | Improve structure/format of the code |
