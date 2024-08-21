@@ -1,5 +1,5 @@
-git 규칙
-
+# Fluffy Time Git & GitHub 규칙
+1. Git
 
 git 브랜치 전략
 
