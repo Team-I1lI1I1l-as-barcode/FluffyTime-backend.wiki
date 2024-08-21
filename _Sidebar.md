@@ -1,6 +1,6 @@
 # 🐶FluffyTime😼
 * [**홈**](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki)
-* [**GitHub**](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/GitHub)
+* [**Git & GitHub**](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/Git-&-GitHub)
 * [**컨벤션**](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [**프로토타입**](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85)
 * [**기능 요구사항**](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
