@@ -55,7 +55,7 @@ ex) feature/[기능]-[상세_기능]
 git push origin feature/[기능]
 
 
-## git commit 컨벤션
+## Git Commit 컨벤션
 
 gitmoji -c : [커밋에 맞는 gitmoji를 선택합니다]
 
@@ -136,7 +136,7 @@ Enter the commit message: [자세한 커밋 메시지]
 # ------------------
 ```
 
-## git issue 컨벤션
+## Git Issue 컨벤션
 ```
 ### Title: [feature/(기능)] (이슈 설명)
 이슈 제목을 작성해주세요.
