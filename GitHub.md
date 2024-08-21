@@ -4,7 +4,7 @@
 git 브랜치 전략
 
 ---
-git commit 컨벤션
+### git commit 컨벤션
 
 gitmoji -c : [커밋에 맞는 gitmoji를 선택합니다]
 Enter the commit title : [커밋타입: 작업내용]
@@ -84,7 +84,7 @@ Enter the commit message: [자세한 커밋 메시지]
 ```
 
 ---
-git issue 컨벤션
+### git issue 컨벤션
 ```
 ### Title: [feature/(기능)] (이슈 설명)
 이슈 제목을 작성해주세요.
