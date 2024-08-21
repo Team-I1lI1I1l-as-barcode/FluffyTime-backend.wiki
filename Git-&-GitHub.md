@@ -1,7 +1,58 @@
 # Fluffy Time Git & GitHub 규칙
 1. Git
 
-git 브랜치 전략
+# Git 브랜치 전략
+
+## Git Flow 전략
+### main
+- 라이브 서버에 제품으로 출시되는 브랜치
+- 배포를 위한 브랜치
+- 배포 가능한 상태만을 관리
+
+### dev
+- 다음 출시 버전을 대비하여 개발하는 브랜치
+- 병합을 위한 브랜치
+
+### feature
+- 추가 기능 개발 브랜치
+- 각자 개발할 공간인 브랜치
+
+<br>
+
+        각자 개발할 기능을 위한 feature 브랜치 생성 후, 개발을 완료하면 dev 브랜치에 머지
+
+
+
+## 브랜치 merge 규칙
+
+1. main 브랜치에는 모든 feature 브랜치를 merge한 후의 상태인 dev 브랜치만을 merge한다
+2. main 브랜치에 merge 시에는 팀원 모두의 approve를 받아야한다
+3. dev 브랜치에 신규 기능 및 버그 개선 상태를 merge 시에는 팀원 한 명의 approve를 받아야한다
+4. feature 브랜치에 merge 시에는 충돌 상태만 확인 후 바로 merge 가능하다
+
+<br>
+
+## 브랜치 이름 규칙
+
+팀원은 각각 구현할 기능을 맡아 알아보기 쉽도록 원격 브랜치 이름을 설정한다
+<br>
+ex) feature/[기능]
+<br>
+<br>
+이후 상세 기능에 대한 브랜치는 로컬 브랜치를 생성한다
+<br>
+ex) feature/[기능]-[상세_기능]
+
+| 브랜치 맨 앞 | 설명 |
+|---|---|
+| feature | 새로운 기능 추가 | 
+| fix | 버그 개선 | 
+| design | css 레이아웃 수정 | 
+
+<br>
+로컬 환경에서 기능 구현 후 자신의 원격 브랜치(feature/[기능])에 push한다
+<br>
+git push origin feature/[기능]
 
 
 ## git commit 컨벤션
