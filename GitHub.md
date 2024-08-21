@@ -3,8 +3,9 @@
 
 git 브랜치 전략
 
----
+
 ### git commit 컨벤션
+---
 
 gitmoji -c : [커밋에 맞는 gitmoji를 선택합니다]
 
