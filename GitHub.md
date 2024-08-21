@@ -3,7 +3,7 @@
 
 git 브랜치 전략
 
-
+---
 git commit 컨벤션
 
 | 아이콘 | 코드 | 설명 | 원문 |
@@ -43,7 +43,7 @@ git commit 컨벤션
 | 🔊    | `:loud_sound:` | 로그 추가/수정 | Add or update logs |
 | 🙈    | `:see_no_evil:` | .gitignore 추가/수정 | Add or update a .gitignore file |
 
-
+---
 git issue 컨벤션
 ```
 ### Title: [feature/(기능)] (이슈 설명)
