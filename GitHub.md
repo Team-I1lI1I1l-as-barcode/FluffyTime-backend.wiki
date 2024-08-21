@@ -8,6 +8,7 @@ git commit 컨벤션
 
 gitmoji -c : [커밋에 맞는 gitmoji를 선택합니다]
 Enter the commit title : []
+Enter the commit message: []
 
 
 | 아이콘 | 코드 | 설명 | 원문 |
