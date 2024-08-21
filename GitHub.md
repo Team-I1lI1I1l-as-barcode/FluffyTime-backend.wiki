@@ -7,8 +7,8 @@ git 브랜치 전략
 git commit 컨벤션
 
 gitmoji -c : [커밋에 맞는 gitmoji를 선택합니다]
-Enter the commit title : []
-Enter the commit message: []
+Enter the commit title : [커밋타입: 작업내용]
+Enter the commit message: [자세한 커밋 메시지]
 
 
 
