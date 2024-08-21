@@ -115,7 +115,8 @@
   * 알람 읽음, 읽지않음 설정
 - 관리자 페이지
   * 신고 처리 기능
-
+- 배포
+  * AWS EC2, Route 53, RDS, S3
 ## ⏰ WBS
 ```mermaid
 gantt
