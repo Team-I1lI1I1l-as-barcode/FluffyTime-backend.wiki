@@ -173,4 +173,18 @@ gantt
         일반 회원가입 기능 : 2024-08-01, 5d
         이메일 인증 기능 : 2024-08-01, 5d
 ```
-
+## ⏰ WBS
+```mermaid
+gantt
+    title Fluffy Time 2차 Project WBS
+    dateFormat YY-MM-DD
+    section 기획
+        2차 프로젝트 기획: 2024-08-19, 1d
+        프로토타입 제작(Figma) :2024-08-19, 1d
+    section 팀 작업
+        1차 미구현 사항 진행 : 2024-08-19, 7d
+        FluffyTime version 1.0 병합 : 2024-08-20, 1d
+        1차 미구현 사항 병합 : 2024-08-26, 1d
+        2차 프로젝트 기능 개발 : 2024-08-26, 7d
+        프로젝트 배포 : 2024-09-02, 4d
+```
