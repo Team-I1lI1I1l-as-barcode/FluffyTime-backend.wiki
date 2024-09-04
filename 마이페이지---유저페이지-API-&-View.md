@@ -296,6 +296,106 @@
   "message": "서버 에러"
 }
 ```
+### 📌 유저 차단 API
+
+- **Method**: POST
+- **URL**: `/api/users/block`
+- **Description**: 유저를 차단
+- **View Template**:
+- **Request Parameters**:
+    - `HttpServletRequest`: 클라이언트의 HTTP 요청
+    - `nickname`: 차단할 유저 닉네임
+- **Response Status Code**:
+    - `200 ok`: 유저 차단 성공
+    - `404 not found`: 응답 코드, 메세지
+    - `500 Internal Server Error`: 응답 코드, 메세지
+- **Response**
+
+```json
+{
+	"userBlockResult" : "user block result"
+}
+```
+```json
+{
+  "code": "JWTE-002",
+  "message": "토큰을 찾을 수 없습니다."
+}
+```
+```json
+{
+  "code": "GE-009",
+  "message": "서버 에러"
+}
+```
+### 📌 유저 차단 해제 API
+
+- **Method**: DELETE
+- **URL**: `/api/users/unblock`
+- **Description**: 유저 차단을 해제
+- **View Template**:
+- **Request Parameters**:
+    - `HttpServletRequest`: 클라이언트의 HTTP 요청
+    - `nickname`: 차단 해제할 유저 닉네임
+- **Response Status Code**:
+    - `200 ok`: 유저 차단 해제 성공
+    - `404 not found`: 응답 코드, 메세지
+    - `500 Internal Server Error`: 응답 코드, 메세지
+- **Response**
+
+```json
+{
+	"userBlockResult" : "user unblock result"
+}
+```
+```json
+{
+  "code": "JWTE-002",
+  "message": "토큰을 찾을 수 없습니다."
+}
+```
+```json
+{
+  "code": "GE-009",
+  "message": "서버 에러"
+}
+
+```
+```json
+{
+  "code": "GE-009",
+  "message": "서버 에러"
+}
+
+```
+### 📌 유저 차단 목록 업로드 API
+- **Method**: GET
+- **URL**: `/api/users/block/list`
+- **Description**: 차단한 유저의 목록 로드
+- **View Template**:
+- **Request Parameters**:
+    - `HttpServletRequest`: 클라이언트의 HTTP 요청
+- **Response Status Code**:
+    - `200 ok`: 유저 차단 목록 로드 성공
+    - `404 not found`: 응답 코드, 메세지
+    - `500 Internal Server Error`: 응답 코드, 메세지
+```json
+{
+	"blockUserList" : "user block list"
+}
+```
+```json
+{
+  "code": "JWTE-002",
+  "message": "토큰을 찾을 수 없습니다."
+}
+```
+```json
+{
+  "code": "GE-009",
+  "message": "서버 에러"
+}
+```
 ***
 ## 마이페이지 / 유저페이지 View 목록
 
