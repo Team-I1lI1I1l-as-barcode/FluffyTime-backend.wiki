@@ -379,6 +379,7 @@
     - `200 ok`: 유저 차단 목록 로드 성공
     - `404 not found`: 응답 코드, 메세지
     - `500 Internal Server Error`: 응답 코드, 메세지
+- **Response**
 ```json
 {
 	"blockUserList" : "user block list"
