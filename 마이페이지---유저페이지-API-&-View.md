@@ -313,7 +313,7 @@
 
 ```json
 {
-	"userBlockResult" : "user block result"
+  "userBlockResult" : "user block result"
 }
 ```
 ```json
@@ -345,7 +345,7 @@
 
 ```json
 {
-	"userBlockResult" : "user unblock result"
+  "userBlockResult" : "user unblock result"
 }
 ```
 ```json
@@ -382,7 +382,7 @@
 - **Response**
 ```json
 {
-	"blockUserList" : "user block list"
+  "blockUserList" : "user block list"
 }
 ```
 ```json
