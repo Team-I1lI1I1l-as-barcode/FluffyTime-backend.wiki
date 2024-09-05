@@ -1,23 +1,18 @@
 # 팔로우 API & View
 
 ## 팔로우 API 목록
-### 📌 **아이디, 비밀번호 검증 API**
+<aside>
+1️⃣   팔로우 등록
+
 - **Method**: POST
-- **URL**: `/api/users/login`
-- **Description**: 로그인 / 아이디(이메일), 비밀번호 검증
-- **View Template**: x
+- **URL**: `/api/follow/add`
+- **Description**: 팔로우 기능
+- **View Template**: 없음
 - **Request Parameters**:
-    - `email` : ID(이메일)
-    - `password` : 비밀번호
+    - `followingUserId` : 현재 유저 ID (팔로우 하는 사람의 ID)
+    - `followedUserNickname` : 상대 유저 닉네임 (팔로우 당하는 사람의 닉네임)
+    - `HttpServletRequest` : 클라이언트의 HTTP 요청
 - **Response Status Code**:
-    - `200 ok` : access token cookie, refresh token cookie
-    - `400 bad request` : 응답 코드, 메세지
-    - `404 not found`: 응답 코드, 메세지
-    - `401 unauthorized`: 응답 코드, 메세지
-- **Response**
-```json
-{
-    "code": "GE-010",
-    "message": "잘못된 요청"
-}
-```
+    - `201 Created`: 팔로우 등록 성공
+    - `400 Bad Request` : 팔로우 등록 실패
+</aside>
