@@ -13,3 +13,4 @@
   * [팔로우](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%ED%8C%94%EB%A1%9C%EC%9A%B0-API-&-View)
   * [좋아요](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-API-&-View)
   * [채팅](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EC%B1%84%ED%8C%85)
+  * [알림](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EC%95%8C%EB%A6%BC)
