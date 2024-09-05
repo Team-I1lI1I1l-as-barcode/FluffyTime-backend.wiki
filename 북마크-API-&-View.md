@@ -16,3 +16,15 @@
     - `201 Created`: 댓글 등록 성공
     - `400 Bad Request`: 입력 값 오류
 ***
+
+<aside>
+📌 **북마크 삭제하기**
+
+- **Method**: POST
+- **URL**: `/api/bookmarks/delete/{bookmarkId}`
+- **Description**:  북마크 ID를 통해 특정 북마크를 삭제합니다.
+- **Request Parameters**:
+    - `bookmarkId`: 삭제할 북마크 ID
+- **Response Status Code**:
+    - `200 OK`:  북마크 삭제 성공
+</aside>
