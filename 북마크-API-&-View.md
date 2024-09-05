@@ -36,7 +36,13 @@
     - `bookmarkId`: 삭제할 북마크 ID
 - **Response Status Code**:
     - `200 OK`:  북마크 삭제 성공
+```
+{
+  "errorCode": "BE-002",
+  "errorMessage": "북마크를 찾을 수 없습니다."
+}
 
+```
 ***
 
 ### 📌 **사용자가 북마크한 게시물 목록 조회하기**
