@@ -1,6 +1,6 @@
-# 게시물 / 댓글 / 답글 API & View
+# 게시물 / 릴스 /댓글 / 답글 API & View
 
-## 게시물 / 댓글 / 답글 API 목록
+## 게시물 / 릴스 / 댓글 / 답글 API 목록
 ### 📌 **댓글 등록**
 
 - **Method**: GET
@@ -559,4 +559,49 @@
 
 ```
 
+***
+### 📌 **모든 릴스 불러오기**
+- **Method**: GET
+- **URL**: `/api/reels`
+- **Description**: 모든 릴스 정보 반환
+- **Request Parameters**:
+    - `HttpServletRequest`: 사용자 인증 및 세션 정보가 포함
+- **Response Status Code**:
+    - `200 OK`: 릴스 불러오기 성공
+- **Response Body**:
+```
+[
+  {
+    "reelsId": 1,
+    "postId": 123,
+    "userId": 456,
+    "filename": "example.mp4",
+    "filepath": "/videos/example.mp4",
+    "filesize": 2048,
+    "mimetype": "video/mp4",
+    "content": "이것은 릴스 포스트의 내용입니다.",
+    "nickname": "user123",
+    "profileImageUrl": "/images/profile/user123.png",
+    "isBookmarked": false,
+    "likeCount": 100,
+    "isLiked": true},
+  ...
+]
+```
+
+***
+### 📌 **릴스 페이지 불러오기**
+
+- **Method**: GET
+- **URL**: `/reels`
+- **Description**: 릴스 페이지를 반환 (HTML로 렌더링된 페이지)
+- **View Template**: `post/reels`
+- **Request Parameters**:
+    - `HttpServletRequest`: 사용자 인증 및 세션 정보가 포함
+- **Response Status Code**:
+    - `200 OK`: 릴스 페이지 반환 성공
+- **Response Body**:
+    - `Model`에 `reelsList` 추가 후 `post/reels` 템플릿으로 페이지 반환
+
 </aside>
+
