@@ -15,4 +15,4 @@
   * [채팅](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EC%B1%84%ED%8C%85)
   * [알림](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EC%95%8C%EB%A6%BC)
   * [멘션](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EB%A9%98%EC%85%98)
-  * [관리자](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EB%A9%98%EC%85%98)
+  * [관리자](https://github.com/Team-I1lI1I1l-as-barcode/FluffyTime/wiki/%EA%B4%80%EB%A6%AC%EC%9E%90-%ED%8E%98%EC%9D%B4%EC%A7%80-API-&-View)
