@@ -11,7 +11,6 @@
     - `userId` : 유저 ID
 - **Response Status Code**:
     - `200 ok`: 북마크 성공
-***
 ```
 {
   "bookmarkId": Long,
@@ -27,7 +26,7 @@
 }
 
 ```
-
+***
 ### 📌 **북마크 삭제하기**
 
 - **Method**: POST
