@@ -41,6 +41,7 @@
 - **Response Status Code**:
     - `200 OK`: 요청 성공 시 북마크 목록을 반환
 - **Response:**
+```
 [
   {
     "bookmarkId": Long,
@@ -48,7 +49,7 @@
     "postId": Long
   }
 ]
-
+```
 ***
 ### 📌 **사용자가 북마크한 사용자 조회하기**
 
@@ -60,7 +61,7 @@
 - **Response Status Code**:
     - `200 OK`: 요청 성공 시 게시물을 북마크한 사용자 목록을 반환
 - **Response:**
-
+```
 [
   {
     "bookmarkId": Long,
@@ -68,7 +69,7 @@
     "postId": Long
   }
 ]
-
+```
 ***
 ### 📌 **사용자가 게시물을 북마크했는지 조회하기**
 
@@ -81,5 +82,9 @@
 - **Response Status Code**:
     - `200 OK`: 북마크 여부를 반환
 - **Response:**
-
+```
+{
+  "isBookmarked": true
+}
+```
 
