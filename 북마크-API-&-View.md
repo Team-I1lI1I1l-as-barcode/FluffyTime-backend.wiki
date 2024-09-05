@@ -1,22 +1,32 @@
 # 북마크 API & View
 
 ## 북마크 API 목록
-### 📌 **북마크 등록**
+### 📌 **북마크 생성하기**
 
 - **Method**: GET
-- **URL**: `/api/comments/reg`
-- **Description**: 댓글 등록
-- **View Template:** X
+- **URL**: `/api/bookmarks/reg`
+- **Description**: 게시글에 대한 북마크를 생성합니다.
 - **Request Parameters**:
     - `postId` : 게시글 ID
     - `userId` : 유저 ID
-    - `content` : 댓글 내용
-    - `createdAt` : 댓글 생성일자
 - **Response Status Code**:
-    - `201 Created`: 댓글 등록 성공
-    - `400 Bad Request`: 입력 값 오류
+    - `200 ok`: 북마크 성공
 ***
+```
+{
+  "bookmarkId": Long,
+  "postId": Long,
+  "userId": Long
+}
+```
 
+```
+{
+  "errorCode": "BE-001",
+  "errorMessage": "이미 이 게시물에 대한 북마크가 존재합니다."
+}
+
+```
 
 ### 📌 **북마크 삭제하기**
 
