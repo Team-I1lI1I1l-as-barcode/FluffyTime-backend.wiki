@@ -385,7 +385,7 @@
 ```
 
 ***
-### 📌 **게시물 이미지 등록**
+### 📌 **게시물 파일 등록**
 
 - **Method**: POST
 - **URL:** `/api/posts/upload`
@@ -558,6 +558,44 @@
 }
 
 ```
+***
+### 📌**현재 사용자가 게시물의 작성자인지 확인**
+
+- **Method**: GET
+- **URL**: `/api/posts/is-author/{id}`
+- **Description**: 현재 요청을 보낸 사용자가 특정 게시물의 작성자인지 확인
+- **Request Parameters**:
+    - `postId` : 게시글 ID
+- **Response Status Code**:
+    - `200 ok`  : 성공
+- **Response:**
+```
+{
+  "isAuthor": true  // 또는 false
+}
+```
+
+***
+### 📌**게시물 댓글 기능 설정**
+
+- **Method**: POST
+- **URL:**  `/api/posts/toggle-comments/{id}`
+- **Description**: 특정 게시물의 댓글 기능을 켜거나 끕니다
+- **Request Parameters**:
+    - `postId` : 게시글 ID
+- **Response Status Code**:
+    - `200 ok`  : 댓글 기능 상태 변경 성공
+
+***
+### 📌 **다른사람에게 게시물 좋아요  숨기기 기능**
+
+- **Method**: POST
+- **URL:**  `*/api/posts/toggle-like-visibility/{id}*`
+- **Description**: 특정 게시물의 좋아요 수를 다른 사용자에게 숨기거나 표시합니다.
+- **Request Parameters**:
+    - `postId` : 게시글 ID
+- **Response Status Code**:
+    - `200 ok`  : 좋아요 숨기기 상태 변경 성공
 
 ***
 ### 📌 **모든 릴스 불러오기**
